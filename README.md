@@ -99,7 +99,3 @@ The application uses a relational database structure consisting of **14 core tab
    Open your browser and go to `http://127.0.0`.
 
 ---
-
-
-* GitHub: [@codeByAmal](https://github.com)
-* LinkedIn: [Amal Aravind](https://linkedin.com)
